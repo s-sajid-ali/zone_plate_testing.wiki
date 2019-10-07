@@ -11,6 +11,8 @@ Directory structure & Contents:
 
         * *tilt.sh* : bash script to loop over angles of interest for simulation and save the results in a different folder.
 
+        * *pyvips_dict.py* : Contains the three dimensional array rotation function along with libvips format conversion dictionary. 
+      
         * results : folder containing the results. 
 
      * *plots* : contains the code used to generate plots.
